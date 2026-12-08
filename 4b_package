@@ -1,0 +1,2 @@
+]633;E;echo 'Command: python3 -c "from EmotionDetection import emotion_detector\x3b print('\\''EmotionDetection package imported successfully'\\'')"';2a6f87a6-9ff9-48e3-abd6-d1180cf17c85]633;CCommand: python3 -c "from EmotionDetection import emotion_detector; print('EmotionDetection package imported successfully')"
+EmotionDetection package imported successfully
